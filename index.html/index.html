@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экотуризм в России | Аттестационная работа</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-mountain logo-icon"></i>
+                    <div>
+                        <h1>Экотуризм в России</h1>
+                        <p>Открой для себя природные богатства страны</p>
+                    </div>
+                </div>
+                
+                <nav>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#about">О проекте</a></li>
+                        <li><a href="#destinations">Направления</a></li>
+                        <li><a href="#gallery">Галерея</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">О проекте</a></li>
+            <li><a href="#destinations">Направления</a></li>
+            <li><a href="#gallery">Галерея</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+    </div>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Герой-секция -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Откройте удивительный мир российской природы</h2>
+                    <p>Экологический туризм - это способ путешествовать с заботой об окружающей среде, поддерживая местные сообщества и сохраняя природные богатства.</p>
+                    <a href="#destinations" class="btn">Начать путешествие</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- О проекте -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <h2 class="section-title">О проекте</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Этот сайт создан в рамках итоговой аттестационной работы и посвящен экологическому туризму в России. Мы стремимся показать красоту и разнообразие природных достопримечательностей нашей страны.</p>
+                        <p>Экотуризм - это не просто отдых на природе, это осознанное путешествие, которое минимизирует негативное воздействие на окружающую среду и способствует сохранению природного наследия.</p>
+                        <p>На сайте представлена информация о наиболее интересных экологических маршрутах, заповедниках и национальных парках России.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Популярные направления -->
+        <section class="destinations-section" id="destinations">
+            <div class="container">
+                <h2 class="section-title">Популярные направления</h2>
+                <p class="section-subtitle">Откройте для себя уникальные природные места России</p>
+                
+                <div class="destinations-grid">
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Байкал">
+                        </div>
+                        <div class="destination-content">
+                            <h3>Озеро Байкал</h3>
+                            <p>Самое глубокое и чистое озеро в мире, объект Всемирного наследия ЮНЕСКО.</p>
+                            <a href="#" class="btn-secondary">Подробнее</a>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1550686041-366ad85a1355?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w-600&q=80" alt="Алтай">
+                        </div>
+                        <div class="destination-content">
+                            <h3>Алтайские горы</h3>
+                            <p>Жемчужина Сибири с нетронутой природой, чистыми реками и горными пейзажами.</p>
+                            <a href="#" class="btn-secondary">Подробнее</a>
+                        </div>
+                    </div>
+                    
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1589567667330-b17e5a7f3045?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Камчатка">
+                        </div>
+                        <div class="destination-content">
+                            <h3>Камчатка</h3>
+                            <p>Земля вулканов и гейзеров, уникальный природный заповедник на Дальнем Востоке.</p>
+                            <a href="#" class="btn-secondary">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Галерея -->
+        <section class="gallery-section" id="gallery">
+            <div class="container">
+                <h2 class="section-title">Галерея</h2>
+                <p class="section-subtitle">Удивительные природные ландшафты России</p>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="байкал.jpg" alt="Байкал">
+                        <div class="gallery-overlay">
+                            <p>Озеро Байкал</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <img src="altay.png" alt="Алтай">
+                        <div class="gallery-overlay">
+                            <p>Алтайские горы</p>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <img src="камчатка.jpeg" alt="Камчатка">
+                        <div class="gallery-overlay">
+                            <p>Камчатка</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section class="contacts-section" id="contacts">
+            <div class="container">
+                <h2 class="section-title">Контакты</h2>
+                
+                <div class="contacts-content">
+                    <div class="contacts-info">
+                        <h3>Свяжитесь с нами</h3>
+                        <p>Если у вас есть вопросы об экотуризме в России или предложения по сотрудничеству, заполните форму обратной связи.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>ecotourism@example.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4>Телефон</h4>
+                                    <p>+7 (999) 123-45-67</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Адрес</h4>
+                                    <p>Москва, ул. Природная, д. 10</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <h3>Форма обратной связи</h3>
+                        <form id="feedbackForm">
+                            <div class="form-group">
+                                <label for="name">Имя</label>
+                                <input type="text" id="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Сообщение</label>
+                                <textarea id="message" rows="4" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn">Отправить</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Экотуризм в России</h3>
+                    <p>Забота о природе - наша ответственность</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Быстрые ссылки</h4>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#about">О проекте</a></li>
+                        <li><a href="#destinations">Направления</a></li>
+                        <li><a href="#gallery">Галерея</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Мы в соцсетях</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Экотуризм в России. Аттестационная работа по веб-разработке.</p>
+                <p>Все изображения взяты из открытых источников.</p>
+            </div>
+        </div>
+    </footer>
+    <button id="scrollToTopBtn" class="scroll-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+    <script src="script.js"></script>
+</body>
+</html>
